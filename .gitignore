@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# runtime data
+data/
+*.log
+
+# local scratch
+*.bundle
+abalookup/
+
+# python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+
+# editors / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
